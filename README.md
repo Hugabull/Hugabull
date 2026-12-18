@@ -2,7 +2,7 @@
 Hiya, I'm Marshall (They/Them), a Software Engineering student at the University of New Brunswick.
 
 #### Experience
-I have experience with Java, JavaScript, Typescript, HTML, React, CSS, C, C#, Python, and SQL. I also have a lot of work experience, such as a grade 12 web development co-op, 5 years of work in retail, and I have been working as a customer service representative at a financial institution for over a year.
+I have experience with Java, JavaScript, Typescript, HTML, React, CSS, C, C#, Python, and SQL. I also have a lot of work experience, such as app development for the Government Agency, web development for a nonprofit, 5 years of work in retail, and a year of working as a customer service representative at a financial institution.
 
 #### Hobbies and interests
 I enjoy playing video games, exploring trails with my Onewheel, and spending time with my friends and family.
